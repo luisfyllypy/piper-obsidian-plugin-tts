@@ -1,0 +1,9 @@
+{
+  "id": "tts-piper-hibrido-windows",
+  "name": "Híbrido TTS (Windows)",
+  "version": "2.0.0",
+  "minAppVersion": "1.1.0",
+  "description": "Text-to-Speech nativo e modular. Versão otimizada para Windows 11 com FFplay (Desktop) e servidor Node.js (Mobile).",
+  "author": "Luis",
+  "isDesktopOnly": false
+}
